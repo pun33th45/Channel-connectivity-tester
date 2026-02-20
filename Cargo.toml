@@ -1,0 +1,17 @@
+[package]
+name = "telnet_client"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "ChannelConnectivityTester"
+path = "src/main.rs"
+
+[dependencies]
+eframe = "0.24"
+egui = "0.24"
+egui_plot = "0.24"
+telnet = "0.2"
+winapi = { version = "0.3", features = ["winuser", "windef"] }
+rust_xlsxwriter = "0.79"
+rfd = "0.14"
